@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+
+<head> 
+
+<style>
+    /*inline para el background color y formato de la tabla*/
+    
+  input[type=text], .booking{ /*Establece contenido del formuraio como se va organizar y como se van a ver los textos*/
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type=text],.booking { /*Establece proporciones del  contenido y como se van a ver el input de email */ 
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+
+input[type=submit],.booking { /*Establece proporciones del contenido y como se va ver el input del buton */
+  width: 100%;
+  background-color: gray;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=date],.booking { /*Establece proporciones del  contenido y como se van a ver el input de email */ 
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+
+input[type=number],.booking { /*Establece proporciones del  contenido y como se van a ver el input de email */ 
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+    
+    </style>
+
+
+</head>
+
+
+
+
+<body>
+
+
+
+<!--Booking form -->
+<div class="booking">
+<form method="post" action="Hotel.php">
+  <h1><center><b> Book Now</b></center> </h1>
+  Checking in date:<input type="date" name="idatein"><br><br>
+ Checking out date:<input type="date" name="idateout"><br><br>
+    Contact Person:<input type="text" name="contactperson"><br><br>
+   Number of Guest:<input type ="text" name="guest_number"><br><br>
+    <input type="submit" onclick="alert('Send')" value="submit">
+
+</form>
+</div>
+    
+
+</body> 
+
+
+
+
+
+</html>

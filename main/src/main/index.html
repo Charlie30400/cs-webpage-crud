@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html>
+<meta lang="eng">
+<meta name="author" content="Carlos E. Rodríguez Méndez">
+<meta name="Description" content="IntroPageforHotels">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" type="text/css" href="Intro.css">
+<!--<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">-->
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Oswald">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open Sans">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<meta charset="UTF-8">
+
+<style>
+
+*{
+  box-sizing:border-box;/* Should be removed. Only for demonstration */
+}
+
+/* Create two equal columns that floats next to each other */
+.column {
+  float:left;
+  width: 25%;
+  padding: 20px;
+  height: 300px; 
+}
+
+/* Clear floats after the columns */
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+
+}
+
+
+
+
+</style>
+
+
+
+<head>
+  <nav>
+<div id="navbar">
+
+<ul>
+  <li> <a href="">Home </a></li>
+  <li><a href=" ">About </a></li>
+  <li><a href=" "> Book Now</a></li>
+  <li><a href=" ">Contact</a></li>  
+</ul>
+
+
+
+</div>
+</nav>
+
+
+
+</head>
+
+
+
+<body> 
+  <!--Booking Form -->
+     <form method="post" action="Hotel.php">
+   <header class="w3-display-container w3-wide " id="home">
+    <img class="w3-image" src="images/CaribeHilton.jpg" alt="Intro Image" width="1600" height="1060"><!-- -->
+    <div class="w3-display-left w3-padding-large">
+      <h1 class="w3-text-white" style="font-size: 48; "><b>Fantasy Island Resort</b></h1>
+      <div class="w3-display-left w3-padding w3-col l6 m8">
+   
+    </div> <div class="w3-container  w3-padding-16">
+        <div class="w3-row-padding" style="margin:0 -16px;">
+          <div class="w3-half w3-margin-bottom">
+          
+            <input class="w3-input w3-border" type="date" placeholder="DD MM YYYY" name="idatein" required><!-- The idatein is used and php to send the date to the Data Base -->
+          </div>
+          <div class="w3-half">
+        
+            <input class="w3-input w3-border" type="date" placeholder="DD MM YYYY" name="idateout" required> <!--The idateout is used and php to send the date to the Data Base -->
+          </div>
+        </div>
+        <div class="w3-row-padding" style="margin:8px -16px;">
+          <div class="w3-half w3-margin-bottom">
+          
+            <input class="w3-input w3-border" type="text" placeholder="Contact Person"  name="contactperson" min="1" max="6"><!--The contactperson is used and php to send the information to the Data Base -->
+          </div>
+          <div class="w3-half">
+           
+          <input class="w3-input w3-border" type="text" placeholder="Guest Number" name="guest_number" min="0" max="6">
+          </div>
+        </div>
+         <input type="submit" onclick="myfunction()" value="submit">
+
+         <script> //This javascript function is used when information is send
+           function myfunction(){
+            alert("successfully Send");
+           }
+         </script>
+
+</form>
+       
+    </div>
+  </div>
+</header>
+
+<br>
+<br>
+<br>  
+<br>
+<br>
+<br>  
+
+
+   
+       
+   <!-- Page content -->
+<div class="w3-content" style="max-width:1532px;">
+
+  
+
+  <div class="w3-row-padding w3-padding-16"> <!-- class of w3school library for creating aligned borders -->
+    <div class="w3-third w3-margin-bottom">
+      <img src="images/Caribe-Hilton-Guestrooms.jpg" alt="Normal" style="width:105%; height:189px;"> <!--This phote has height at contrast to the others. The image is much more small -->
+      <div class="w3-container w3-white">
+        <h3>Double Room Standar</h3>
+        <h6 class="w3-opacity">From $99</h6>
+        <p>2 Queen-size be</p>
+        <p>15m<sup>2</sup></p>
+        <p class="w3-large"><i class="fa fa-bath"></i> <i class="fa fa-phone"></i> <i class="fa fa-wifi"></i></p>
+        <button class="w3-button w3-block w3-black w3-margin-bottom">Book Room</button>
+      </div>
+    </div>
+    <div class="w3-third w3-margin-bottom">
+      <img src="images/Member_room.jpg" alt="Norway" style="width:105%">
+      <div class="w3-container w3-white">
+        <h3>Deluxe Suite</h3>
+        <h6 class="w3-opacity">From $1,550</h6>
+        <p>Queen-size bed</p>
+        <p>25m<sup>2</sup></p>
+        <p class="w3-large"><i class="fa fa-bath"></i> <i class="fa fa-phone"></i> <i class="fa fa-wifi"></i> <i class="fa fa-tv"></i></p>
+        <button class="w3-button w3-block w3-black w3-margin-bottom">Book Room</button>
+      </div>
+    </div>
+    <div class="w3-third w3-margin-bottom">
+      <img src="images/Caribe-Hilton-Guestrooms2.jpg" alt="Norway" style="width:100%">
+      <div class="w3-container w3-white">
+        <h3>Double Premium</h3>
+        <h6 class="w3-opacity">From $199</h6>
+        <p>King-size bed</p>
+        <p>40m<sup>2</sup></p>
+        <p class="w3-large"><i class="fa fa-bath"></i> <i class="fa fa-phone"></i> <i class="fa fa-wifi"></i> <i class="fa fa-tv"></i> <i class="fa fa-glass"></i> 
+          <i class=  "fa fa-cutlery"></i></p>
+        <button class="w3-button w3-block w3-black w3-margin-bottom">Book Room</button>
+      </div>
+    </div>
+  </div>
+     <br>
+     <br>
+     <br>
+     <br>
+
+<!--About Section -->
+
+  
+<div class="w3-row-padding" id="about">
+    <div class="w3-col l4 12">
+      <h3>About</h3>
+      <h6>Welcome to Fantasy Island Resorts</b>, rediscover the wonders this world has to offer. Leave your worries aside and enjoy your time, We offer day care service, for those parents looking to relax in the beach or spa. We are always offering deals to our  <b> Members</b> get 25% when you stay a night.</h6>
+    <p>We accept: <i class="fa fa-credit-card w3-large"></i> <i class="fa fa-cc-mastercard w3-large"></i> <i class="fa fa-cc-amex w3-large"></i> <i class="fa fa-cc-cc-visa w3-large"></i><i class="fa fa-cc-paypal w3-large"></i></p>
+    </div>
+    <div class="w3-col l8 12">
+      <!-- Image of location/map -->
+      <img src="images/Hotelmap.jpg" class="w3-image w3-greyscale" style="width:100%;">
+    </div>
+  </div>
+
+
+
+<!--Contact Form-->
+<div class="contact_info">
+<form>
+            <!--Contact form only asks for the email to send more information -->
+   <input type ="text" name="email" placeholder="Email"><br><br>
+    <input type="submit" onclick="alert('Send')" value="submit">
+
+
+</form>
+</div>
+
+
+
+
+<h1> </h1>
+
+
+
+
+
+<hr>
+<!--w3chool library for media icons  -->
+<footer class="iconos">  
+    <i class="fa fa-facebook-official w3-hover-opacity"></i>
+    <i class="fa fa-instagram w3-hover-opacity"></i>
+    <i class="fa fa-snapchat w3-hover-opacity"></i>
+    <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+    <i class="fa fa-twitter w3-hover-opacity"></i>
+
+
+
+        
+</footer>
+
+
+
+</div>
+<br>
+<br>
+<br>
+
+
+
+
+
+
+
+
+
+
+</body>
+
+
+
+
+</html>

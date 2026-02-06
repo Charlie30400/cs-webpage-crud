@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+
+<head> 
+
+<style>
+    /*inline para el background color y formato de la tabla*/
+    
+  input[type=text], .contact_info{ /*Establece contenido del formuraio como se va organizar y como se van a ver los textos*/
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+input[type=text],.contact_info { /*Establece proporciones del  contenido y como se van a ver el input de email */ 
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+
+input[type=submit],.contact_info { /*Establece proporciones del contenido y como se va ver el input del buton */
+  width: 100%;
+  background-color: gray;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type=date],.contact_info { /*Establece proporciones del  contenido y como se van a ver el input de email */ 
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+
+input[type=number],.contact_info { /*Establece proporciones del  contenido y como se van a ver el input de email */ 
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+    
+    </style>
+
+
+</head>
+
+
+
+
+<body>
+
+<!--This page is only for the employee -->
+
+
+
+<div class="contact_info">
+<form method="post" action="registration.php">
+  <h1><center><b> Registration</b></center> </h1>
+ RoomNumber:<input type="text" name="room_number"><br><br>
+      Guest:<input type="text" name="r_guest_number"><br><br>
+       Name:<input type="text" name="name"><br><br>
+  LastName:<input type="text" name="lastname"><br><br>
+     Email:<input type="text" name="email"><br><br>
+   Date-in:<input type ="date" name="date_in"><br><br>
+
+   Date-out:<input type="date"  name="date_out"><br><br>
+
+
+   Credit Card Type:<input type="text" name="creditcard"><br><br>
+  
+    Credit Card Number:<input type="text"  name="cardnumber"><br><br>
+
+   Exp.Date:<input type="date"  name="exp_date"><br><br>
+
+   Security code:<input type="password"  name="security_code"><br><br>
+
+    <input type="submit" onclick="alert('Send')" value="submit">
+
+</form>
+</div>
+
+    
+
+</body> 
+
+
+
+
+
+</html>

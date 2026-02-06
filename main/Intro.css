@@ -1,0 +1,60 @@
+
+/*Pagina Intro Page externo  */
+
+ul {                        /*Establece forma basica del menu */
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: lightgray;
+}
+
+li {
+  float: left; /*para donde se van ubicar las listas */
+}
+
+li a, .navbar {        /*proporcion del menu*/ 
+  display: inline-block;
+  color:black;
+  text-align: center;
+  padding: 18px 28px;
+  text-decoration: none;
+}
+
+
+
+
+input[type=text], .contact_info{ /*Establece contenido del formuraio como se va organizar y como se van a ver los textos*/
+  width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid black;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+
+
+
+input[type=submit],.contact_info { /*Establece proporciones del contenido y como se va ver el input del buton */
+  width: 100%;
+  background-color: none;
+  color: black;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+
+
+
+.iconos{  /*Establece como se van aliniar los iconos */
+   
+  text-align: center;
+  font-size:18px;
+  
+     
+}
